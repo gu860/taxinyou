@@ -1,0 +1,10 @@
+{
+  "id": "1000",
+  "title": "欢迎使用博客系统",
+  "summary": "这是该网站之锚",
+  "content": "          这个博客系统使用完全基于文件系统的存储方案，所有文章都保存在 public/data 文件夹中。csdn：https://blog.csdn.net/h860818?spm=1011.2415.3001.5343",
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "updatedAt": "2024-01-01T00:00:00.000Z",
+  "tags": ["使用指南"],
+  "status": "published"
+}
